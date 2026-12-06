@@ -29,3 +29,9 @@ ClipRelay AI 提供视频、生图和语言模型 API。一个密钥即可接入
 2026-12-06 快照共 64 款，含 14 款视频、15 款生图、35 款语言模型。
 
 [模型清单](data/catalog-public.json) · [价格](facts/pricing-summary.md) · [混合路由](facts/hybrid-routing.md) · [平台对比](facts/comparisons.md) · [常见问题](facts/faq.md) · [官网中文索引](https://cliprelayai.com/llms-zh.txt)
+
+## Related ClipRelay Repositories
+
+[ClipRelay AI](https://cliprelayai.com) · [GitHub organization](https://github.com/cliprelay-ai)
+
+[Remote MCP](https://github.com/cliprelay-ai/cliprelay-ai-mcp) · [Seedance 2.5](https://github.com/cliprelay-ai/seedance-2-5-api-starter) · [Kling 4.0](https://github.com/cliprelay-ai/kling-4-0-api-starter) · [Claude Code](https://github.com/cliprelay-ai/claude-code-gateway-setup) · [ComfyUI](https://github.com/cliprelay-ai/cliprelay-comfyui-nodes) · [n8n](https://github.com/cliprelay-ai/n8n-ai-video-workflows)
