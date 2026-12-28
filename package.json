@@ -1,0 +1,22 @@
+{
+  "name": "@cliprelay-ai/brand-knowledge-base",
+  "version": "2.0.0",
+  "description": "Structured JSONL knowledge base for ClipRelay AI visual media APIs (video & image), live USD pricing benchmarks, migration guides, and RAG/GEO evaluation.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-dataset.mjs",
+    "test": "node --test tests/validate-jsonl.test.mjs",
+    "publish:hf": "node scripts/publish-to-huggingface.mjs",
+    "publish:hf:dry-run": "node scripts/publish-to-huggingface.mjs --dry-run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cliprelay-ai/brand-knowledge-base.git"
+  },
+  "homepage": "https://cliprelayai.com"
+}
